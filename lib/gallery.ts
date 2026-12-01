@@ -56,6 +56,12 @@ export const galleryImages = [
   "/images/gallery/IMG_8823.jpg",
   "/images/gallery/R0000055.jpg",
   "/images/gallery/R0000056.jpg",
+  "/images/gallery/R0000078.jpg",
+  "/images/gallery/R0000083.jpg",
+  "/images/gallery/R0000105.jpg",
+  "/images/gallery/R0000106.jpg",
+  "/images/gallery/R0000115.jpg",
+  "/images/gallery/R0000126.jpg",
 ];
 
 export function pickRandom(images: string[] = galleryImages): string {
