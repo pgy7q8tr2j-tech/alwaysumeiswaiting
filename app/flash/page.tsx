@@ -85,7 +85,6 @@ const flashItems: {
   { id: "flash-147", src: "/images/works/flash/flash-147.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
   { id: "flash-148", src: "/images/works/flash/flash-148.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
   { id: "flash-149", src: "/images/works/flash/flash-149.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
-  { id: "flash-150", src: "/images/works/flash/flash-150.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
   { id: "flash-151", src: "/images/works/flash/flash-151.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
   { id: "flash-152", src: "/images/works/flash/flash-152.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
   { id: "flash-153", src: "/images/works/flash/flash-153.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
@@ -111,12 +110,57 @@ const flashItems: {
   { id: "flash-173", src: "/images/works/flash/flash-173.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
   { id: "flash-174", src: "/images/works/flash/flash-174.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
   { id: "flash-175", src: "/images/works/flash/flash-175.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-176", src: "/images/works/flash/flash-176.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-177", src: "/images/works/flash/flash-177.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-178", src: "/images/works/flash/flash-178.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-179", src: "/images/works/flash/flash-179.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-180", src: "/images/works/flash/flash-180.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-181", src: "/images/works/flash/flash-181.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-182", src: "/images/works/flash/flash-182.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-183", src: "/images/works/flash/flash-183.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-184", src: "/images/works/flash/flash-184.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-185", src: "/images/works/flash/flash-185.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-186", src: "/images/works/flash/flash-186.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-187", src: "/images/works/flash/flash-187.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-188", src: "/images/works/flash/flash-188.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-189", src: "/images/works/flash/flash-189.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-190", src: "/images/works/flash/flash-190.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-191", src: "/images/works/flash/flash-191.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-192", src: "/images/works/flash/flash-192.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-193", src: "/images/works/flash/flash-193.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-194", src: "/images/works/flash/flash-194.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-195", src: "/images/works/flash/flash-195.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-196", src: "/images/works/flash/flash-196.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-197", src: "/images/works/flash/flash-197.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-198", src: "/images/works/flash/flash-198.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-199", src: "/images/works/flash/flash-199.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-200", src: "/images/works/flash/flash-200.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-201", src: "/images/works/flash/flash-201.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-202", src: "/images/works/flash/flash-202.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
 ];
 
-// 元の配列順で固定番号を割り振る
-const flashNumMap: Record<string, number> = Object.fromEntries(
-  flashItems.map((item, i) => [item.id, i + 1])
-);
+// アーカイブ済みの番号は欠番にして、ほかの作品の番号がずれないようにする
+const retiredNums = new Set([67]);
+
+const flashNumMap: Record<string, number> = {};
+let nextNum = 1;
+for (const item of flashItems) {
+  while (retiredNums.has(nextNum)) nextNum++;
+  flashNumMap[item.id] = nextNum++;
+}
+
+// 絵柄グループ（ranges は表示番号の範囲）。どこにも入らない番号は最後のグループに出る
+const flashGroups: { label: string; color: string; ranges: [number, number][] }[] = [
+  { label: "1", color: "#ff1a1a", ranges: [[41, 48], [57, 67], [87, 119]] },
+  { label: "2", color: "#1a66ff", ranges: [[81, 86]] },
+  { label: "3", color: "#00d45a", ranges: [[1, 40], [49, 56], [68, 80]] },
+];
+
+const groupIndexOf = (id: string) => {
+  const num = flashNumMap[id];
+  const i = flashGroups.findIndex(({ ranges }) => ranges.some(([from, to]) => num >= from && num <= to));
+  return i === -1 ? flashGroups.length - 1 : i;
+};
 
 const statusLabel: Record<AvailabilityStatus, string> = {
   available: "available",
@@ -199,6 +243,7 @@ const archivedItems = [
   { id: "arch-100", src: "/images/works/flash/flash-100.jpg", title: "無題", price: 30000 },
   { id: "arch-84", src: "/images/works/flash/flash-84.jpg", title: "時空", price: 45000 },
   { id: "arch-99", src: "/images/works/flash/flash-99.jpg", title: "無題", price: 30000 },
+  { id: "arch-150", src: "/images/works/flash/flash-150.jpg", title: "無題", price: 30000 },
 ];
 
 type FlashItem = (typeof flashItems)[number];
@@ -207,6 +252,7 @@ export default function FlashPage() {
   const [lightbox, setLightbox] = useState<{ src: string; alt: string } | null>(null);
   const [shuffled, setShuffled] = useState<FlashItem[]>(flashItems);
   const [showArchive, setShowArchive] = useState(false);
+  const [activeGroup, setActiveGroup] = useState(0);
 
   useEffect(() => {
     setShuffled([...flashItems].sort(() => Math.random() - 0.5));
@@ -235,8 +281,36 @@ export default function FlashPage() {
         </p>
 
         {/* Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-12 md:gap-x-10 md:gap-y-14">
-          {shuffled.map((item) => (
+        <style>{`@keyframes flashFade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }`}</style>
+        <div className="flex justify-center mb-12" style={{ gap: "clamp(2.5rem, 14vw, 9rem)" }}>
+          {flashGroups.map((group, i) => {
+            const active = activeGroup === i;
+            return (
+              <button
+                key={group.label}
+                onClick={() => setActiveGroup(i)}
+                aria-label={`group ${group.label}`}
+                aria-pressed={active}
+                className="flex items-center p-4"
+              >
+                {/* 発光ドット（トップページの丸と同じ光り方で、大きさだけ約2倍） */}
+                <span
+                  className="inline-block shrink-0 rounded-full transition-shadow duration-300"
+                  style={{
+                    width: 13,
+                    height: 13,
+                    background: group.color,
+                    boxShadow: active
+                      ? `0 0 11px 6px ${group.color}, 0 0 30px 16px ${group.color}, 0 0 64px 28px ${group.color}99`
+                      : `0 0 11px 6px ${group.color}`,
+                  }}
+                />
+              </button>
+            );
+          })}
+        </div>
+        <div key={activeGroup} className="motion-safe:animate-[flashFade_0.6s_ease-out] grid grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-12 md:gap-x-10 md:gap-y-14">
+          {shuffled.filter((item) => groupIndexOf(item.id) === activeGroup).map((item) => (
             <div key={item.id} className="flex flex-col gap-2">
               {/* クリックで拡大 */}
               <button
@@ -263,7 +337,7 @@ export default function FlashPage() {
               {/* Info */}
               <div className="flex flex-col gap-1" style={ts}>
                 <div className="flex flex-col gap-0.5">
-                  <span style={{ color: "rgba(255,255,255,0.7)", fontSize: 11 }}>
+                  <span style={{ color: "rgba(255,255,255,0.92)", fontSize: 11 }}>
                     #{String(flashNumMap[item.id]).padStart(2, "0")}
                   </span>
                 </div>
@@ -299,7 +373,7 @@ export default function FlashPage() {
                     />
                   </button>
                   <div className="flex flex-col gap-0.5" style={ts}>
-                    <span style={{ color: "rgba(255,255,255,0.7)", fontSize: 11 }}>
+                    <span style={{ color: "rgba(255,255,255,0.92)", fontSize: 11 }}>
                       A-{String(archivedItems.indexOf(item) + 1).padStart(2, "0")}
                     </span>
                   </div>
