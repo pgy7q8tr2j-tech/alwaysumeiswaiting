@@ -5,7 +5,7 @@ import PhotoBackground from "@/components/PhotoBackground";
 import BookingDepositButton from "@/components/BookingDepositButton";
 import HomeButton from "@/components/HomeButton";
 
-const mono = { fontFamily: "'Courier New', Courier, monospace" };
+const mono = { fontFamily: "'Courier New', Courier, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Noto Sans JP', monospace" };
 const ts   = { ...mono, textShadow: "0 1px 6px rgba(0,0,0,0.7)" };
 
 const steps = [
@@ -15,12 +15,12 @@ const steps = [
     en: "please send your desired design, placement, and size via dm.",
   },
   {
-    num: "02", title: "デザイン相談  /  design consultation",
+    num: "02", title: "design consultation  /  デザイン相談",
     desc: "DMにてデザインの詳細を詰めます。flash / customどちらでも対応します。",
     en: "we'll discuss the details via dm. both flash and custom designs available.",
   },
   {
-    num: "03", title: "日程確定  /  scheduling",
+    num: "03", title: "scheduling  /  日程確定",
     desc: "空き状況を確認のうえ、施術日程を確定します。",
     en: "we'll confirm the appointment date based on availability.",
   },
@@ -57,12 +57,12 @@ export default function BookingPage() {
                 {step.num}
               </span>
               <div>
-                <h2 className="text-white text-xs mb-2" style={ts}>{step.title}</h2>
-                <p className="text-white text-[11px] leading-relaxed" style={ts}>
-                  {step.desc}
-                </p>
-                <p className="text-white text-[10px] leading-relaxed mt-1" style={ts}>
+                <h2 className="text-white text-xs font-light mb-2" style={ts}>{step.title}</h2>
+                <p className="text-white text-[11px] font-bold leading-relaxed" style={ts}>
                   {step.en}
+                </p>
+                <p className="text-white text-[10px] font-light leading-relaxed mt-1" style={ts}>
+                  {step.desc}
                 </p>
               </div>
             </div>
@@ -90,12 +90,12 @@ export default function BookingPage() {
           <BookingDepositButton />
         </div>
 
-        <p className="mt-8 text-white text-[10px] leading-loose max-w-sm" style={{ ...ts, opacity: 0.85 }}>
-          ※ 予約金はキャンセルの場合、返金いたしません。<br />
-          ※ 施術代金から予約金を差し引いた金額を当日お支払いください。<br />
-          <br />
+        <p className="mt-8 text-white text-[10px] font-light leading-loose max-w-sm" style={{ ...ts, opacity: 0.85 }}>
           * deposit is non-refundable.<br />
-          * remaining balance due on the day of your appointment.
+          * remaining balance due on the day of your appointment.<br />
+          <br />
+          ※ 予約金はキャンセルの場合、返金いたしません。<br />
+          ※ 施術代金から予約金を差し引いた金額を当日お支払いください。
         </p>
 
         <a
