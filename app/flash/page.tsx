@@ -302,7 +302,7 @@ export default function FlashPage() {
                     background: group.color,
                     boxShadow: active
                       ? `0 0 11px 6px ${group.color}, 0 0 30px 16px ${group.color}, 0 0 64px 28px ${group.color}99`
-                      : `0 0 11px 6px ${group.color}`,
+                      : `0 0 7px 2px ${group.color}99`,
                   }}
                 />
               </button>

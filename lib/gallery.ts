@@ -53,7 +53,6 @@ export const galleryImages = [
   "/images/gallery/IMG_8230.jpg",
   "/images/gallery/IMG_8232.jpg",
   "/images/gallery/IMG_8237.jpg",
-  "/images/gallery/IMG_8823.jpg",
   "/images/gallery/R0000055.jpg",
   "/images/gallery/R0000056.jpg",
   "/images/gallery/R0000078.jpg",
@@ -62,7 +61,20 @@ export const galleryImages = [
   "/images/gallery/R0000106.jpg",
   "/images/gallery/R0000115.jpg",
   "/images/gallery/R0000126.jpg",
+  "/images/gallery/R0000119.jpg",
+  "/images/gallery/R0000136.jpg",
+  "/images/gallery/R0000166.jpg",
+  "/images/gallery/R0000173.jpg",
+  "/images/gallery/R0000177.jpg",
+  "/images/gallery/R0000256.jpg",
+  "/images/gallery/R0000286.jpg",
+  "/images/gallery/R0000308.jpg",
+  "/images/gallery/shell-painting.jpg",
 ];
+
+// アーカイブ（背景にも days にも出さない）。画像ファイルは残してあるので、
+// 上の配列に戻せば再び表示されます。
+//   "/images/gallery/IMG_8823.jpg"  2026-12-29
 
 export function pickRandom(images: string[] = galleryImages): string {
   return images[Math.floor(Math.random() * images.length)];
