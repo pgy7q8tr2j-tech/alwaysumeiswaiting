@@ -137,6 +137,28 @@ const flashItems: {
   { id: "flash-200", src: "/images/works/flash/flash-200.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
   { id: "flash-201", src: "/images/works/flash/flash-201.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
   { id: "flash-202", src: "/images/works/flash/flash-202.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-203", src: "/images/works/flash/flash-203.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-204", src: "/images/works/flash/flash-204.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-205", src: "/images/works/flash/flash-205.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-206", src: "/images/works/flash/flash-206.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-207", src: "/images/works/flash/flash-207.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-208", src: "/images/works/flash/flash-208.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-209", src: "/images/works/flash/flash-209.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-210", src: "/images/works/flash/flash-210.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-211", src: "/images/works/flash/flash-211.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-212", src: "/images/works/flash/flash-212.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-213", src: "/images/works/flash/flash-213.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-214", src: "/images/works/flash/flash-214.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-215", src: "/images/works/flash/flash-215.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-216", src: "/images/works/flash/flash-216.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-217", src: "/images/works/flash/flash-217.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-218", src: "/images/works/flash/flash-218.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-219", src: "/images/works/flash/flash-219.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-220", src: "/images/works/flash/flash-220.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-221", src: "/images/works/flash/flash-221.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-222", src: "/images/works/flash/flash-222.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-223", src: "/images/works/flash/flash-223.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-224", src: "/images/works/flash/flash-224.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
 ];
 
 // アーカイブ済みの番号は欠番にして、ほかの作品の番号がずれないようにする
@@ -152,7 +174,7 @@ for (const item of flashItems) {
 // 絵柄グループ（ranges は表示番号の範囲）。どこにも入らない番号は最後のグループに出る
 const flashGroups: { label: string; color: string; ranges: [number, number][] }[] = [
   { label: "1", color: "#ff1a1a", ranges: [[41, 48], [57, 67], [87, 119]] },
-  { label: "2", color: "#1a66ff", ranges: [[81, 86]] },
+  { label: "2", color: "#1a66ff", ranges: [[81, 86], [120, 141]] },
   { label: "3", color: "#00d45a", ranges: [[1, 40], [49, 56], [68, 80]] },
 ];
 
