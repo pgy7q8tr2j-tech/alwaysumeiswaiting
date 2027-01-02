@@ -159,6 +159,33 @@ const flashItems: {
   { id: "flash-222", src: "/images/works/flash/flash-222.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
   { id: "flash-223", src: "/images/works/flash/flash-223.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
   { id: "flash-224", src: "/images/works/flash/flash-224.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-225", src: "/images/works/flash/flash-225.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-226", src: "/images/works/flash/flash-226.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-227", src: "/images/works/flash/flash-227.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-228", src: "/images/works/flash/flash-228.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-229", src: "/images/works/flash/flash-229.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-230", src: "/images/works/flash/flash-230.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-231", src: "/images/works/flash/flash-231.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-232", src: "/images/works/flash/flash-232.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-233", src: "/images/works/flash/flash-233.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-234", src: "/images/works/flash/flash-234.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-235", src: "/images/works/flash/flash-235.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-236", src: "/images/works/flash/flash-236.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-237", src: "/images/works/flash/flash-237.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-238", src: "/images/works/flash/flash-238.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-239", src: "/images/works/flash/flash-239.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-240", src: "/images/works/flash/flash-240.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-241", src: "/images/works/flash/flash-241.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-242", src: "/images/works/flash/flash-242.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-243", src: "/images/works/flash/flash-243.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-244", src: "/images/works/flash/flash-244.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-245", src: "/images/works/flash/flash-245.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-246", src: "/images/works/flash/flash-246.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-247", src: "/images/works/flash/flash-247.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-248", src: "/images/works/flash/flash-248.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-249", src: "/images/works/flash/flash-249.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-250", src: "/images/works/flash/flash-250.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
+  { id: "flash-251", src: "/images/works/flash/flash-251.jpg", title: "無題",  price: 30000, size: "", availability: "available", priceId: DEPOSIT_PRICE_ID },
 ];
 
 // アーカイブ済みの番号は欠番にして、ほかの作品の番号がずれないようにする
@@ -175,7 +202,7 @@ for (const item of flashItems) {
 const flashGroups: { label: string; color: string; ranges: [number, number][] }[] = [
   { label: "1", color: "#ff1a1a", ranges: [[41, 48], [57, 67], [87, 119]] },
   { label: "2", color: "#1a66ff", ranges: [[81, 86], [120, 141]] },
-  { label: "3", color: "#00d45a", ranges: [[1, 40], [49, 56], [68, 80]] },
+  { label: "3", color: "#00d45a", ranges: [[1, 40], [49, 56], [68, 80], [142, 168]] },
 ];
 
 const groupIndexOf = (id: string) => {
